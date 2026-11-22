@@ -25,7 +25,7 @@
 
 <p> my primary one is, if it isn't obvious enough, ESC from cookie run: kingdom 𖹭 , and my secondary is apple white from ever after high. </p>
 
-<p> i am happily taken by my lovely girlfriend ‹𝟹 </p>
+<p> i am no longer taken .. (¬_¬") </p>
 
 <p> i loove love love eternalflour / mysticsugar. they're my crk otp 𖹭 whether it's back when they were virtues or present day. </p>
 
