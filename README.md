@@ -9,6 +9,7 @@
   
 <p> </p>
 <div align="center">
+  
 ${\textsf{\color{#b55384}Welcome, welcome to my garden of sloth!~}}$
     
 <p>  </p>
