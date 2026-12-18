@@ -48,6 +48,18 @@ ${\textsf{\color{#b55384}،، 𝘔𝘺 𝘥𝘦𝘢𝘳, 𝘺𝘰𝘶 𝘥𝘦�
 
 ${\textsf{\color{#b55384} ~ pt's eternal sugar cookie ‹𝟹 ~ }}$
 
+<details>
+  <summary><h2>nominations</h2></summary>
+
+[pt-rewards](https://github.com/Ponytowns-rewards).
+[pt-fashion](https://github.com/pt-fashion).
+[pt-ships](https://github.com/pt-ship-nominations).
+
+  
+</details>
+
+<br>
+
 <p> as of writing this, it's late at night, i'll continue at some point. </p>
 
 
