@@ -46,7 +46,7 @@ ${\textsf{\color{#b55384}،، 𝘔𝘺 𝘥𝘦𝘢𝘳, 𝘺𝘰𝘶 𝘥𝘦�
 
 <p> main stuff i am interested in right now are .. Cookie Run: Kingdom, Dandy's World, Spooky Month, Letters From Sixteen, Daybreak: Remisted (roblox), Sofia The First (grew up watching the show and ive recently rewatched the entirety of it, still as awesome as ever... however i do not like royal magic in the slightest) Ever After High, .. </p>
 
-${\textsf{\color{#b55384}~ pt's eternal sugar cookie ‹𝟹 ~}}$
+${\textsf{\color{#b55384} ~ pt's eternal sugar cookie ‹𝟹 ~ }}$
 
 <p> as of writing this, it's late at night, i'll continue at some point. </p>
 
