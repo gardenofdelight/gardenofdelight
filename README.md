@@ -33,7 +33,7 @@
 
 <p> C+H is always welcome and even encouraged unless stated otherwise! stated otherwise as in, if i have any form of DNI in my name. I love cuddle piles and sitting together with people even if we're both not down to talk. </p>
 
-<p> ،، 𝘔𝘺 𝘥𝘦𝘢𝘳, 𝘺𝘰𝘶 𝘥𝘦𝘴𝘦𝘳𝘷𝘦 𝘢 𝘮𝘰𝘮𝘦𝘯𝘵 𝘰𝘧 𝘳𝘦𝘴𝘵!” </p>
+${\textsf{\color{#b55384}،، 𝘔𝘺 𝘥𝘦𝘢𝘳, 𝘺𝘰𝘶 𝘥𝘦𝘴𝘦𝘳𝘷𝘦 𝘢 𝘮𝘰𝘮𝘦𝘯𝘵 𝘰𝘧 𝘳𝘦𝘴𝘵!”}}$
 
 <p> W2I! If i am sitting still and not speaking, whether i'm with a friend or alone, it usually means that i am offtab. i am more often than not offtab doing other stuff, so if you'd like to interact id advise to Whisper me! because it is not a 100% guarantee that i will notice you if you do not. sometimes i am late to read whispers aswell though and i am very sorry for said times. </p>
 
